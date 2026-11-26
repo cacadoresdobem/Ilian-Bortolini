@@ -1,1 +1,2 @@
 window.PIX_KEY="COLOQUE-SUA-CHAVE-PIX-AQUI";
+ 
